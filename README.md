@@ -1,176 +1,322 @@
-<h1 align="center">Hi there, I'm Priyanshu 👋</h1>
+<div align="center">
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=2563EB&center=true&vCenter=true&width=650&lines=Full+Stack+Engineer+%F0%9F%9A%80;Mobile+App+Developer+%F0%9F%93%B1;React+%C2%B7+Next.js+%C2%B7+Flutter;Turning+coffee+into+code+%E2%98%95" alt="Typing SVG" />
-</p>
+# Hey, I'm Priyanshu 👋
 
-<p align="center">
-<a href="https://priyanshubindal.in"><img src="https://img.shields.io/badge/Portfolio-priyanshubindal.in-2563EB?style=flat-square&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/priyanshu-bindal-4b720332a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:mr99soul@gmail.com"><img src="https://img.shields.io/badge/Email-mr99soul%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=priyanshu-bindal&style=flat-square&color=2563EB&label=Profile+Views" />
-</p>
+### Full-Stack Developer · Mobile Developer · Product Builder
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/master/Assets/Images/gradient.gif" width="100%" height="3px">
-</p>
+I build **modern web & mobile products** with a focus on
+**performance, great UX, clean architecture, and polished interfaces.**
 
-<table align="center">
-<tr>
-<td width="60%" valign="middle">
+<br/>
 
-## 🚀 About Me
+<a href="https://priyanshubindal.in">
+  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/priyanshu-bindal-4b720332a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:mr99soul@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-I'm a Full Stack and Mobile Developer who loves turning ideas into performant, user-focused digital products. I build with **React**, **Next.js**, and **Flutter**, and I'm happiest when I'm shipping something new.
+<br/><br/>
 
-```js
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=700&lines=Building+digital+products+that+feel+great.;Full-Stack+Web+%2B+Mobile+Development;React+%7C+Next.js+%7C+TypeScript+%7C+Flutter;Turning+ideas+into+shipped+products+%F0%9F%9A%80" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **Full-Stack & Mobile Developer** who enjoys taking products from an idea to a working, polished experience.
+
+I care about more than just making things work — I like building software that is **fast, intuitive, maintainable, and visually refined.**
+
+```ts
 const priyanshu = {
-  role: "Full Stack Developer",
-  stack: ["React", "Next.js", "Flutter"],
-  building: "Web & Mobile Apps",
-  currentlyLearning: "System Design",
-  funFact: "Debugs better after chai ☕",
-  status: "Available for new projects ✅"
+  role: "Full-Stack Developer",
+  focus: ["Web Applications", "Mobile Apps", "Product Engineering"],
+
+  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+  mobile: ["Flutter", "Dart"],
+  backend: ["Node.js", "Express", "PostgreSQL", "MongoDB"],
+  cloud: ["Supabase", "Firebase", "Vercel"],
+
+  currentlyLearning: [
+    "System Design",
+    "Advanced TypeScript",
+    "Scalable Architecture"
+  ],
+
+  mindset: "Build → Ship → Learn → Improve"
 };
 ```
 
-- 🔭 Currently building web & mobile apps as a freelance Full Stack Developer
-- 🌱 Sharpening my skills in Next.js, TypeScript, and system design
-- 💼 Open to Software Engineer opportunities
-- ⚡ Fun fact: I ship faster than my coffee gets cold
-- 📫 Reach me at **mr99soul@gmail.com**
+### Currently
 
-</td>
-<td width="40%" align="center">
+* 🔭 Building and shipping **web & mobile applications**
+* 🌱 Deepening my knowledge of **system design & scalable architecture**
+* ⚡ Exploring better **UI/UX, animations & product engineering**
+* 💼 Open to **software engineering opportunities & interesting projects**
+* ☕ Powered by chai, curiosity and questionable amounts of debugging
 
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%"/>
+---
 
-</td>
-</tr>
-</table>
+# ⚡ Tech Stack
 
-<br/>
+<div align="center">
 
-## 🛠️ Tech Stack
+### Frontend
 
-<p align="center">
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,framer" />
 
-**Frontend**
-<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue" />
+### Mobile
 
-**Mobile**
-<br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,android" />
 
-**Backend & Database**
-<br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+### Backend & Database
 
-**Tools**
-<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,firebase,supabase" />
 
-</p>
+### Tools & Workflow
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/master/Assets/Images/gradient.gif" width="100%" height="3px">
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,figma,postman,vscode,vercel" />
 
-## ✨ Featured Projects
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
+
 <td width="50%">
 
 ### 🛒 Shopystore
-Multi-vendor e-commerce platform with real-time analytics, built for complex business requirements.
 
-`Next.js 16` `Prisma 7` `PostgreSQL`
+A multi-vendor e-commerce platform designed around real-world business workflows, analytics and scalable data management.
 
-[🔗 Live Demo](https://shopify-dashboard-opal.vercel.app/shop)
+**Stack**
+
+`Next.js 16` · `Prisma 7` · `PostgreSQL`
+
+<a href="https://shopify-dashboard-opal.vercel.app/shop">
+Live Demo →
+</a>
 
 </td>
+
 <td width="50%">
 
 ### 📅 bookmyslot
-Slot booking application with a clean UX and reliable scheduling logic.
 
-`TypeScript`
+A clean and responsive appointment scheduling application focused on a simple booking experience and reliable scheduling logic.
 
-[🔗 Live Demo](https://bookmyslot-seven.vercel.app) · [💻 Code](https://github.com/priyanshu-bindal/bookmyslot)
+**Stack**
+
+`TypeScript` · `Web App`
+
+<a href="https://bookmyslot-seven.vercel.app">
+Live Demo →
+</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/priyanshu-bindal/bookmyslot">
+Source →
+</a>
 
 </td>
+
 </tr>
+
 <tr>
+
 <td width="50%">
 
 ### 🎮 PokeDash
-Interactive Pokémon dashboard with rich data visualization and a fully responsive layout.
 
-`React`
+An interactive Pokémon dashboard combining API-driven data, responsive UI and data visualization.
 
-[🔗 Live Demo](https://pokedash0.vercel.app/)
+**Stack**
+
+`React` · `REST API`
+
+<a href="https://pokedash0.vercel.app/">
+Live Demo →
+</a>
 
 </td>
+
 <td width="50%">
 
 ### 🛍️ swiftmart
-Cross-platform shopping app built for a smooth, native-feeling experience.
 
-`Flutter` `Dart`
+A cross-platform shopping application built with Flutter, focused on a smooth, native-feeling mobile experience.
 
-[🔗 Live Demo](https://swiftmart-bay.vercel.app) · [💻 Code](https://github.com/priyanshu-bindal/swiftmart)
+**Stack**
+
+`Flutter` · `Dart`
+
+<a href="https://swiftmart-bay.vercel.app">
+Live Demo →
+</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/priyanshu-bindal/swiftmart">
+Source →
+</a>
 
 </td>
+
 </tr>
-</table>
-
-<p align="center">
-<a href="https://priyanshubindal.in/projects"><img src="https://img.shields.io/badge/🔍_View_All_Projects-2563EB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/master/Assets/Images/gradient.gif" width="100%" height="3px">
-</p>
-
-## 💼 Experience
-
-<table>
-<tr><td>🧑‍💻</td><td><b>Full Stack Developer</b> — Freelance / Independent<br/><sub>Building scalable web and mobile applications for clients using Next.js, React, and Flutter.</sub></td></tr>
-<tr><td>📱</td><td><b>Mobile App Developer</b> — Tech Startup<br/><sub>Developed and maintained cross-platform mobile apps using Flutter and Dart, including complex UI animations and REST API integrations.</sub></td></tr>
-<tr><td>🎨</td><td><b>Frontend Web Developer</b> — Digital Agency<br/><sub>Built responsive, interactive UIs using React and Tailwind CSS, working closely with UI/UX designers.</sub></td></tr>
 </table>
 
 <br/>
 
-## 📬 Let's Connect
+<a href="https://priyanshubindal.in/projects">
+  <img src="https://img.shields.io/badge/Explore_All_Projects-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-<p align="center">
-Got a project idea, a question, or just want to say hi? My inbox is always open. 🚀
-</p>
+</div>
 
-<p align="center">
-<a href="https://priyanshubindal.in"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-2563EB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/priyanshu-bindal-4b720332a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:mr99soul@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+---
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/master/Assets/Images/gradient.gif" width="100%" height="3px">
-</p>
+# 🧩 What I Build
 
-<p align="center"><sub>✨ © 2026 Priyanshu Bindal · Thanks for stopping by! ✨</sub></p>
+```text
+┌───────────────────────────────────────────────────────────┐
+│                                                           │
+│   WEB APPLICATIONS                                       │
+│   SaaS · Dashboards · E-commerce · Business Platforms   │
+│                                                           │
+│   MOBILE APPLICATIONS                                    │
+│   Flutter · Cross-platform · REST APIs · Animations     │
+│                                                           │
+│   PRODUCT EXPERIENCES                                    │
+│   Responsive UI · UX · Micro-interactions · Performance │
+│                                                           │
+│   BACKEND SYSTEMS                                        │
+│   APIs · Databases · Authentication · Architecture      │
+│                                                           │
+└───────────────────────────────────────────────────────────┘
+```
+
+---
+
+# 🏗️ Engineering Philosophy
+
+I try to keep my development process simple:
+
+**01 — Understand**
+
+> Understand the problem before writing the solution.
+
+**02 — Design**
+
+> Think about architecture, UX and scalability early.
+
+**03 — Build**
+
+> Write clean, reusable and maintainable code.
+
+**04 — Ship**
+
+> A working product beats a perfect idea sitting locally.
+
+**05 — Improve**
+
+> Measure, learn, refactor and keep moving.
+
+---
+
+# 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=priyanshu-bindal&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=transparent" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-bindal&layout=compact&hide_border=true&theme=transparent" height="165"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=priyanshu-bindal&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu-bindal&hide_border=true&area=true&bg_color=00000000&color=2563EB&line=2563EB&point=2563EB" width="95%"/>
+
+</div>
+
+---
+
+# 💼 Experience
+
+| Role                           | Focus                                              |
+| ------------------------------ | -------------------------------------------------- |
+| 🧑‍💻 **Full-Stack Developer** | Building scalable web & mobile products            |
+| 📱 **Mobile Developer**        | Flutter applications, animations & API integration |
+| 🎨 **Frontend Developer**      | React, responsive UI & interactive experiences     |
+
+---
+
+# 🎯 2026 Goals
+
+```text
+[████████████████░░░░]  Advanced TypeScript
+
+[███████████████░░░░░]  System Design
+
+[██████████████░░░░░░]  Scalable Backend Architecture
+
+[████████████████░░░░]  Better UI / UX
+
+[████████████░░░░░░░░]  Open Source Contributions
+
+[██████████████░░░░░░]  Build More Products
+```
+
+---
+
+# 🤝 Let's Build Something
+
+Have an interesting idea, product, collaboration, or just want to talk tech?
+
+<div align="center">
+
+### I'm always open to interesting conversations.
+
+<br/>
+
+<a href="https://priyanshubindal.in">
+  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-2563EB?style=for-the-badge" />
+</a>
+
+<a href="mailto:mr99soul@gmail.com">
+  <img src="https://img.shields.io/badge/✉️_Email-Contact-EA4335?style=for-the-badge" />
+</a>
+
+<a href="https://www.linkedin.com/in/priyanshu-bindal-4b720332a/">
+  <img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=priyanshu-bindal&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+**"Build things. Ship things. Learn things."**
+
+<br/>
+
+<sub>© 2026 Priyanshu Bindal · Built with code & caffeine ☕</sub>
+
+</div>
